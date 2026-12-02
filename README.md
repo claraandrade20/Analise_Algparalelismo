@@ -1,7 +1,7 @@
 # Análise comparativa de algoritmos com uso de paralelismo
 
-**Disciplina:** Computação Paralela  
-**Dupla:** Clara Andrade e (preencher o segundo nome e os RAs)  
+**Disciplina:** Computação paralela concorrente 
+**Dupla:** Clara Andrade e Danilo Ribeiro  
 **Repositório:** https://github.com/claraandrade20/Analise_Algparalelismo
 
 ## Resumo

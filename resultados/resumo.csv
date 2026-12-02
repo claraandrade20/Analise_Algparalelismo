@@ -1,0 +1,70 @@
+﻿metodo,arquivo,natureza,tamanho,palavra,caracteres,threads,dispositivo,repeticoes,media_ms,desvio_ms,min_ms,max_ms,ocorrencias,speedup,eficiencia
+SerialCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU serial,5,2.9493,0.1620,2.6911,3.0820,1866,1.0000,1.0000
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU pool=1,5,3.3656,0.3102,2.9206,3.7638,1866,0.8763,0.8763
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,2,CPU pool=2,5,9.3146,7.7193,2.6096,22.4450,1866,0.3166,0.1583
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,4,CPU pool=4,5,7.3400,4.4573,3.2921,13.0041,1866,0.4018,0.1005
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,8,CPU pool=8,5,5.3246,1.8101,3.8530,8.3577,1866,0.5539,0.0692
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,12,CPU pool=12,5,5.8858,2.0050,3.9006,8.2345,1866,0.5011,0.0418
+ParallelGPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,256,GPU Intel(R) UHD Graphics wg=256,5,3.0793,0.9055,2.1882,4.4819,1866,0.9578,
+SerialCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU serial,5,8.2784,1.0451,6.9670,9.6883,6012,1.0000,1.0000
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU pool=1,5,9.8657,0.8930,8.7440,10.9085,6012,0.8391,0.8391
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,2,CPU pool=2,5,6.9393,0.9367,6.0836,8.3293,6012,1.1930,0.5965
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,4,CPU pool=4,5,5.5445,1.4597,4.2143,7.9271,6012,1.4931,0.3733
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,8,CPU pool=8,5,5.4105,0.9543,4.3466,6.9537,6012,1.5301,0.1913
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,12,CPU pool=12,5,5.5011,0.9108,4.5550,6.5241,6012,1.5048,0.1254
+ParallelGPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,256,GPU Intel(R) UHD Graphics wg=256,5,4.5162,1.0051,3.5719,5.7296,6012,1.8330,
+SerialCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU serial,5,26.9903,2.8829,23.9463,31.2310,20769,1.0000,1.0000
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU pool=1,5,26.0684,2.6248,24.0738,30.6132,20769,1.0354,1.0354
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,2,CPU pool=2,5,18.0447,0.9736,17.1491,19.6889,20769,1.4957,0.7479
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,4,CPU pool=4,5,15.8654,1.4682,14.9049,18.4415,20769,1.7012,0.4253
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,8,CPU pool=8,5,15.1668,0.7128,14.3697,15.9666,20769,1.7796,0.2224
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,12,CPU pool=12,5,17.4867,2.2996,14.0234,19.5663,20769,1.5435,0.1286
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,64,GPU Intel(R) UHD Graphics wg=64,5,14.9909,1.3800,13.3915,17.0017,20769,1.8004,
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,128,GPU Intel(R) UHD Graphics wg=128,5,15.9741,1.3194,14.0439,17.7187,20769,1.6896,
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,256,GPU Intel(R) UHD Graphics wg=256,5,14.9011,1.0486,13.1275,15.9202,20769,1.8113,
+SerialCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU serial,5,5.8916,2.6735,3.4169,10.4369,2194,1.0000,1.0000
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU pool=1,5,4.2198,0.4858,3.6876,4.9996,2194,1.3962,1.3962
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,2,CPU pool=2,5,3.3773,1.1780,2.4792,5.4303,2194,1.7445,0.8722
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,4,CPU pool=4,5,2.8894,0.5439,2.0794,3.3263,2194,2.0391,0.5098
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,8,CPU pool=8,5,3.7818,0.6874,2.9948,4.7361,2194,1.5579,0.1947
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,12,CPU pool=12,5,3.5597,1.4231,2.6406,5.9962,2194,1.6551,0.1379
+ParallelGPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,256,GPU Intel(R) UHD Graphics wg=256,5,2.1209,0.6674,1.5098,3.1013,2194,2.7779,
+SerialCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU serial,5,8.1690,0.7620,7.0112,8.9303,5547,1.0000,1.0000
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU pool=1,5,8.1037,0.4845,7.3141,8.5523,5547,1.0081,1.0081
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,2,CPU pool=2,5,6.4291,1.8402,4.9854,9.6527,5547,1.2706,0.6353
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,4,CPU pool=4,5,4.9796,0.5315,4.5164,5.8919,5547,1.6405,0.4101
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,8,CPU pool=8,5,4.9788,0.4559,4.6023,5.7478,5547,1.6407,0.2051
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,12,CPU pool=12,5,5.7654,1.1920,4.9272,7.8651,5547,1.4169,0.1181
+ParallelGPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,256,GPU Intel(R) UHD Graphics wg=256,5,4.4267,0.7280,3.5450,5.2259,5547,1.8454,
+SerialCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU serial,5,10.3731,1.2613,8.8135,12.1792,8104,1.0000,1.0000
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU pool=1,5,11.0167,0.4861,10.3824,11.6501,8104,0.9416,0.9416
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,2,CPU pool=2,5,8.7633,1.3565,7.2603,10.9308,8104,1.1837,0.5918
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,4,CPU pool=4,5,6.9254,0.6684,6.0945,7.6650,8104,1.4978,0.3745
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,8,CPU pool=8,5,8.8235,1.2427,7.3314,10.6161,8104,1.1756,0.1470
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,12,CPU pool=12,5,7.7198,1.0063,6.2953,8.8285,8104,1.3437,0.1120
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,64,GPU Intel(R) UHD Graphics wg=64,5,5.0977,0.6837,4.5568,5.9618,8104,2.0349,
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,128,GPU Intel(R) UHD Graphics wg=128,5,6.2278,1.3169,4.7695,7.5785,8104,1.6656,
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,256,GPU Intel(R) UHD Graphics wg=256,5,5.6116,1.1199,4.8731,7.5659,8104,1.8485,
+SerialCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU serial,5,2.2139,0.3908,1.9390,2.8923,2056,1.0000,1.0000
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU pool=1,5,2.8611,0.2478,2.5184,3.2030,2056,0.7738,0.7738
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,2,CPU pool=2,5,2.2224,0.3092,1.9546,2.7360,2056,0.9961,0.4981
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,4,CPU pool=4,5,2.1642,0.2310,1.7859,2.4023,2056,1.0229,0.2557
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,8,CPU pool=8,5,2.6368,0.9158,2.0740,4.2311,2056,0.8396,0.1049
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,12,CPU pool=12,5,3.4407,0.2772,3.1412,3.7641,2056,0.6434,0.0536
+ParallelGPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,256,GPU Intel(R) UHD Graphics wg=256,5,1.5587,0.2309,1.3798,1.8847,2056,1.4203,
+SerialCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU serial,5,6.3966,0.6420,5.5762,7.2693,6543,1.0000,1.0000
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU pool=1,5,6.9681,0.5463,6.2786,7.5840,6543,0.9180,0.9180
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,2,CPU pool=2,5,6.0793,0.9096,5.3400,7.4659,6543,1.0522,0.5261
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,4,CPU pool=4,5,5.6779,0.5597,4.8927,6.4561,6543,1.1266,0.2816
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,8,CPU pool=8,5,6.1406,0.4680,5.4540,6.7340,6543,1.0417,0.1302
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,12,CPU pool=12,5,7.3078,1.3572,6.1125,9.3470,6543,0.8753,0.0729
+ParallelGPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,256,GPU Intel(R) UHD Graphics wg=256,5,4.3774,0.4914,3.6730,4.9482,6543,1.4613,
+SerialCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU serial,5,15.3150,2.0376,13.1199,18.0894,14727,1.0000,1.0000
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU pool=1,5,15.4696,1.1795,14.5040,17.0388,14727,0.9900,0.9900
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,2,CPU pool=2,5,11.5550,0.5606,10.8288,12.0882,14727,1.3254,0.6627
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,4,CPU pool=4,5,10.4204,0.9751,9.4403,11.6022,14727,1.4697,0.3674
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,8,CPU pool=8,5,9.8859,1.2955,8.0871,11.6119,14727,1.5492,0.1936
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,12,CPU pool=12,5,12.7790,1.5777,10.7288,14.4030,14727,1.1984,0.0999
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,64,GPU Intel(R) UHD Graphics wg=64,5,8.1754,0.3181,7.8878,8.6740,14727,1.8733,
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,128,GPU Intel(R) UHD Graphics wg=128,5,9.6351,1.3055,8.0256,11.2371,14727,1.5895,
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,256,GPU Intel(R) UHD Graphics wg=256,5,10.1458,1.6083,7.3009,11.0487,14727,1.5095,

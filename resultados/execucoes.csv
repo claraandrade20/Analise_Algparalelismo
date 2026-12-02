@@ -1,0 +1,346 @@
+﻿metodo,arquivo,natureza,tamanho,palavra,caracteres,threads,dispositivo,amostra,ocorrencias,tempo_ns,tempo_ms
+SerialCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU serial,1,1866,3072600,3.0726
+SerialCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU serial,2,1866,2691100,2.6911
+SerialCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU serial,3,1866,3003100,3.0031
+SerialCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU serial,4,1866,3082000,3.0820
+SerialCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU serial,5,1866,2897700,2.8977
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU pool=1,1,1866,3480200,3.4802
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU pool=1,2,1866,3251300,3.2513
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU pool=1,3,1866,3412200,3.4122
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU pool=1,4,1866,3763800,3.7638
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,1,CPU pool=1,5,1866,2920600,2.9206
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,2,CPU pool=2,1,1866,2609600,2.6096
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,2,CPU pool=2,2,1866,4983900,4.9839
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,2,CPU pool=2,3,1866,8401700,8.4017
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,2,CPU pool=2,4,1866,8132900,8.1329
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,2,CPU pool=2,5,1866,22445000,22.4450
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,4,CPU pool=4,1,1866,11253500,11.2535
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,4,CPU pool=4,2,1866,13004100,13.0041
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,4,CPU pool=4,3,1866,5020600,5.0206
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,4,CPU pool=4,4,1866,3292100,3.2921
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,4,CPU pool=4,5,1866,4129600,4.1296
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,8,CPU pool=8,1,1866,5564000,5.5640
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,8,CPU pool=8,2,1866,4249400,4.2494
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,8,CPU pool=8,3,1866,3853000,3.8530
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,8,CPU pool=8,4,1866,8357700,8.3577
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,8,CPU pool=8,5,1866,4598900,4.5989
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,12,CPU pool=12,1,1866,8234500,8.2345
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,12,CPU pool=12,2,1866,3900600,3.9006
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,12,CPU pool=12,3,1866,5357600,5.3576
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,12,CPU pool=12,4,1866,4189100,4.1891
+ParallelCPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,12,CPU pool=12,5,1866,7747300,7.7473
+ParallelGPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,256,GPU Intel(R) UHD Graphics wg=256,1,1866,2188200,2.1882
+ParallelGPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,256,GPU Intel(R) UHD Graphics wg=256,2,1866,2372500,2.3725
+ParallelGPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,256,GPU Intel(R) UHD Graphics wg=256,3,1866,4481900,4.4819
+ParallelGPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,256,GPU Intel(R) UHD Graphics wg=256,4,1866,3178100,3.1781
+ParallelGPU,DonQuixote-388208.txt (pequeno),Don Quijote,pequeno,que,200000,256,GPU Intel(R) UHD Graphics wg=256,5,1866,3175800,3.1758
+SerialCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU serial,1,6012,8110500,8.1105
+SerialCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU serial,2,6012,9688300,9.6883
+SerialCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU serial,3,6012,8874600,8.8746
+SerialCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU serial,4,6012,6967000,6.9670
+SerialCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU serial,5,6012,7751500,7.7515
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU pool=1,1,6012,10539700,10.5397
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU pool=1,2,6012,10908500,10.9085
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU pool=1,3,6012,8744000,8.7440
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU pool=1,4,6012,9242200,9.2422
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,1,CPU pool=1,5,6012,9894200,9.8942
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,2,CPU pool=2,1,6012,8329300,8.3293
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,2,CPU pool=2,2,6012,6564700,6.5647
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,2,CPU pool=2,3,6012,6271000,6.2710
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,2,CPU pool=2,4,6012,7447900,7.4479
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,2,CPU pool=2,5,6012,6083600,6.0836
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,4,CPU pool=4,1,6012,4214300,4.2143
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,4,CPU pool=4,2,6012,4788700,4.7887
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,4,CPU pool=4,3,6012,7927100,7.9271
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,4,CPU pool=4,4,6012,4916200,4.9162
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,4,CPU pool=4,5,6012,5876400,5.8764
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,8,CPU pool=8,1,6012,4346600,4.3466
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,8,CPU pool=8,2,6012,5136400,5.1364
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,8,CPU pool=8,3,6012,5178300,5.1783
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,8,CPU pool=8,4,6012,5437600,5.4376
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,8,CPU pool=8,5,6012,6953700,6.9537
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,12,CPU pool=12,1,6012,4951100,4.9511
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,12,CPU pool=12,2,6012,6524100,6.5241
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,12,CPU pool=12,3,6012,4555000,4.5550
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,12,CPU pool=12,4,6012,5044100,5.0441
+ParallelCPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,12,CPU pool=12,5,6012,6431400,6.4314
+ParallelGPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,256,GPU Intel(R) UHD Graphics wg=256,1,6012,5426600,5.4266
+ParallelGPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,256,GPU Intel(R) UHD Graphics wg=256,2,6012,3571900,3.5719
+ParallelGPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,256,GPU Intel(R) UHD Graphics wg=256,3,6012,3650300,3.6503
+ParallelGPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,256,GPU Intel(R) UHD Graphics wg=256,4,6012,4202600,4.2026
+ParallelGPU,DonQuixote-388208.txt (medio),Don Quijote,medio,que,599998,256,GPU Intel(R) UHD Graphics wg=256,5,6012,5729600,5.7296
+SerialCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU serial,1,20769,23946300,23.9463
+SerialCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU serial,2,20769,26959400,26.9594
+SerialCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU serial,3,20769,24777300,24.7773
+SerialCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU serial,4,20769,31231000,31.2310
+SerialCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU serial,5,20769,28037600,28.0376
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU pool=1,1,20769,25799600,25.7996
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU pool=1,2,20769,30613200,30.6132
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU pool=1,3,20769,24073800,24.0738
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU pool=1,4,20769,25280800,25.2808
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,1,CPU pool=1,5,20769,24574600,24.5746
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,2,CPU pool=2,1,20769,17897000,17.8970
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,2,CPU pool=2,2,20769,17149100,17.1491
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,2,CPU pool=2,3,20769,19688900,19.6889
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,2,CPU pool=2,4,20769,17539200,17.5392
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,2,CPU pool=2,5,20769,17949500,17.9495
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,4,CPU pool=4,1,20769,14981600,14.9816
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,4,CPU pool=4,2,20769,15585500,15.5855
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,4,CPU pool=4,3,20769,18441500,18.4415
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,4,CPU pool=4,4,20769,15413700,15.4137
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,4,CPU pool=4,5,20769,14904900,14.9049
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,8,CPU pool=8,1,20769,14958900,14.9589
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,8,CPU pool=8,2,20769,15857900,15.8579
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,8,CPU pool=8,3,20769,15966600,15.9666
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,8,CPU pool=8,4,20769,14369700,14.3697
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,8,CPU pool=8,5,20769,14680800,14.6808
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,12,CPU pool=12,1,20769,19566300,19.5663
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,12,CPU pool=12,2,20769,18114400,18.1144
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,12,CPU pool=12,3,20769,14023400,14.0234
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,12,CPU pool=12,4,20769,16423600,16.4236
+ParallelCPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,12,CPU pool=12,5,20769,19305700,19.3057
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,64,GPU Intel(R) UHD Graphics wg=64,1,20769,15491900,15.4919
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,64,GPU Intel(R) UHD Graphics wg=64,2,20769,13391500,13.3915
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,64,GPU Intel(R) UHD Graphics wg=64,3,20769,17001700,17.0017
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,64,GPU Intel(R) UHD Graphics wg=64,4,20769,14952400,14.9524
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,64,GPU Intel(R) UHD Graphics wg=64,5,20769,14117000,14.1170
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,128,GPU Intel(R) UHD Graphics wg=128,1,20769,16284500,16.2845
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,128,GPU Intel(R) UHD Graphics wg=128,2,20769,14043900,14.0439
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,128,GPU Intel(R) UHD Graphics wg=128,3,20769,16123300,16.1233
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,128,GPU Intel(R) UHD Graphics wg=128,4,20769,17718700,17.7187
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,128,GPU Intel(R) UHD Graphics wg=128,5,20769,15700200,15.7002
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,256,GPU Intel(R) UHD Graphics wg=256,1,20769,15268500,15.2685
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,256,GPU Intel(R) UHD Graphics wg=256,2,20769,15049200,15.0492
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,256,GPU Intel(R) UHD Graphics wg=256,3,20769,15140000,15.1400
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,256,GPU Intel(R) UHD Graphics wg=256,4,20769,13127500,13.1275
+ParallelGPU,DonQuixote-388208.txt (grande),Don Quijote,grande,que,2168073,256,GPU Intel(R) UHD Graphics wg=256,5,20769,15920200,15.9202
+SerialCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU serial,1,2194,10436900,10.4369
+SerialCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU serial,2,2194,4726100,4.7261
+SerialCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU serial,3,2194,5576900,5.5769
+SerialCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU serial,4,2194,3416900,3.4169
+SerialCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU serial,5,2194,5301400,5.3014
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU pool=1,1,2194,4264500,4.2645
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU pool=1,2,2194,4136100,4.1361
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU pool=1,3,2194,4999600,4.9996
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU pool=1,4,2194,3687600,3.6876
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,1,CPU pool=1,5,2194,4011000,4.0110
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,2,CPU pool=2,1,2194,3052200,3.0522
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,2,CPU pool=2,2,2194,5430300,5.4303
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,2,CPU pool=2,3,2194,3161700,3.1617
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,2,CPU pool=2,4,2194,2479200,2.4792
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,2,CPU pool=2,5,2194,2763300,2.7633
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,4,CPU pool=4,1,2194,2582000,2.5820
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,4,CPU pool=4,2,2194,3326300,3.3263
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,4,CPU pool=4,3,2194,3301600,3.3016
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,4,CPU pool=4,4,2194,3157500,3.1575
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,4,CPU pool=4,5,2194,2079400,2.0794
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,8,CPU pool=8,1,2194,4736100,4.7361
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,8,CPU pool=8,2,2194,3830300,3.8303
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,8,CPU pool=8,3,2194,3264900,3.2649
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,8,CPU pool=8,4,2194,2994800,2.9948
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,8,CPU pool=8,5,2194,4082800,4.0828
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,12,CPU pool=12,1,2194,3656000,3.6560
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,12,CPU pool=12,2,2194,2640600,2.6406
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,12,CPU pool=12,3,2194,5996200,5.9962
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,12,CPU pool=12,4,2194,2814300,2.8143
+ParallelCPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,12,CPU pool=12,5,2194,2691300,2.6913
+ParallelGPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,256,GPU Intel(R) UHD Graphics wg=256,1,2194,1509800,1.5098
+ParallelGPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,256,GPU Intel(R) UHD Graphics wg=256,2,2194,3101300,3.1013
+ParallelGPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,256,GPU Intel(R) UHD Graphics wg=256,3,2194,2486000,2.4860
+ParallelGPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,256,GPU Intel(R) UHD Graphics wg=256,4,2194,1902400,1.9024
+ParallelGPU,Dracula-165307.txt (pequeno),Dracula,pequeno,the,199999,256,GPU Intel(R) UHD Graphics wg=256,5,2194,1604900,1.6049
+SerialCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU serial,1,5547,7834300,7.8343
+SerialCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU serial,2,5547,7011200,7.0112
+SerialCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU serial,3,5547,8930300,8.9303
+SerialCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU serial,4,5547,8426900,8.4269
+SerialCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU serial,5,5547,8642200,8.6422
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU pool=1,1,5547,8222700,8.2227
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU pool=1,2,5547,8020700,8.0207
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU pool=1,3,5547,8552300,8.5523
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU pool=1,4,5547,7314100,7.3141
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,1,CPU pool=1,5,5547,8408800,8.4088
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,2,CPU pool=2,1,5547,9652700,9.6527
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,2,CPU pool=2,2,5547,5917100,5.9171
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,2,CPU pool=2,3,5547,5751600,5.7516
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,2,CPU pool=2,4,5547,5838600,5.8386
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,2,CPU pool=2,5,5547,4985400,4.9854
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,4,CPU pool=4,1,5547,4744100,4.7441
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,4,CPU pool=4,2,5547,4516400,4.5164
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,4,CPU pool=4,3,5547,4921500,4.9215
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,4,CPU pool=4,4,5547,5891900,5.8919
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,4,CPU pool=4,5,5547,4824200,4.8242
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,8,CPU pool=8,1,5547,5747800,5.7478
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,8,CPU pool=8,2,5547,4787400,4.7874
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,8,CPU pool=8,3,5547,4602300,4.6023
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,8,CPU pool=8,4,5547,4734600,4.7346
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,8,CPU pool=8,5,5547,5022100,5.0221
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,12,CPU pool=12,1,5547,5511100,5.5111
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,12,CPU pool=12,2,5547,5248800,5.2488
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,12,CPU pool=12,3,5547,7865100,7.8651
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,12,CPU pool=12,4,5547,5274600,5.2746
+ParallelCPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,12,CPU pool=12,5,5547,4927200,4.9272
+ParallelGPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,256,GPU Intel(R) UHD Graphics wg=256,1,5547,5096100,5.0961
+ParallelGPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,256,GPU Intel(R) UHD Graphics wg=256,2,5547,5225900,5.2259
+ParallelGPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,256,GPU Intel(R) UHD Graphics wg=256,3,5547,4337600,4.3376
+ParallelGPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,256,GPU Intel(R) UHD Graphics wg=256,4,5547,3929100,3.9291
+ParallelGPU,Dracula-165307.txt (medio),Dracula,medio,the,599999,256,GPU Intel(R) UHD Graphics wg=256,5,5547,3545000,3.5450
+SerialCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU serial,1,8104,8813500,8.8135
+SerialCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU serial,2,8104,10903500,10.9035
+SerialCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU serial,3,8104,10192100,10.1921
+SerialCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU serial,4,8104,9777100,9.7771
+SerialCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU serial,5,8104,12179200,12.1792
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU pool=1,1,8104,11206500,11.2065
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU pool=1,2,8104,11132100,11.1321
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU pool=1,3,8104,10382400,10.3824
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU pool=1,4,8104,11650100,11.6501
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,1,CPU pool=1,5,8104,10712600,10.7126
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,2,CPU pool=2,1,8104,10930800,10.9308
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,2,CPU pool=2,2,8104,8453400,8.4534
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,2,CPU pool=2,3,8104,8935300,8.9353
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,2,CPU pool=2,4,8104,8236600,8.2366
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,2,CPU pool=2,5,8104,7260300,7.2603
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,4,CPU pool=4,1,8104,6365400,6.3654
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,4,CPU pool=4,2,8104,7141200,7.1412
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,4,CPU pool=4,3,8104,7360700,7.3607
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,4,CPU pool=4,4,8104,6094500,6.0945
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,4,CPU pool=4,5,8104,7665000,7.6650
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,8,CPU pool=8,1,8104,8671100,8.6711
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,8,CPU pool=8,2,8104,7331400,7.3314
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,8,CPU pool=8,3,8104,10616100,10.6161
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,8,CPU pool=8,4,8104,9342200,9.3422
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,8,CPU pool=8,5,8104,8156500,8.1565
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,12,CPU pool=12,1,8104,7293800,7.2938
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,12,CPU pool=12,2,8104,7681300,7.6813
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,12,CPU pool=12,3,8104,8500300,8.5003
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,12,CPU pool=12,4,8104,6295300,6.2953
+ParallelCPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,12,CPU pool=12,5,8104,8828500,8.8285
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,64,GPU Intel(R) UHD Graphics wg=64,1,8104,4556800,4.5568
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,64,GPU Intel(R) UHD Graphics wg=64,2,8104,5961800,5.9618
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,64,GPU Intel(R) UHD Graphics wg=64,3,8104,4648900,4.6489
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,64,GPU Intel(R) UHD Graphics wg=64,4,8104,4603100,4.6031
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,64,GPU Intel(R) UHD Graphics wg=64,5,8104,5717900,5.7179
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,128,GPU Intel(R) UHD Graphics wg=128,1,8104,4769500,4.7695
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,128,GPU Intel(R) UHD Graphics wg=128,2,8104,7444900,7.4449
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,128,GPU Intel(R) UHD Graphics wg=128,3,8104,6339800,6.3398
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,128,GPU Intel(R) UHD Graphics wg=128,4,8104,7578500,7.5785
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,128,GPU Intel(R) UHD Graphics wg=128,5,8104,5006400,5.0064
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,256,GPU Intel(R) UHD Graphics wg=256,1,8104,5484900,5.4849
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,256,GPU Intel(R) UHD Graphics wg=256,2,8104,4873100,4.8731
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,256,GPU Intel(R) UHD Graphics wg=256,3,8104,7565900,7.5659
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,256,GPU Intel(R) UHD Graphics wg=256,4,8104,4920300,4.9203
+ParallelGPU,Dracula-165307.txt (grande),Dracula,grande,the,881021,256,GPU Intel(R) UHD Graphics wg=256,5,8104,5213700,5.2137
+SerialCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU serial,1,2056,2054400,2.0544
+SerialCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU serial,2,2056,1992200,1.9922
+SerialCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU serial,3,2056,2892300,2.8923
+SerialCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU serial,4,2056,2191400,2.1914
+SerialCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU serial,5,2056,1939000,1.9390
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU pool=1,1,2056,2785500,2.7855
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU pool=1,2,2056,2518400,2.5184
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU pool=1,3,2056,2862200,2.8622
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU pool=1,4,2056,3203000,3.2030
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,1,CPU pool=1,5,2056,2936300,2.9363
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,2,CPU pool=2,1,2056,2014500,2.0145
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,2,CPU pool=2,2,2056,1954600,1.9546
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,2,CPU pool=2,3,2056,2165600,2.1656
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,2,CPU pool=2,4,2056,2241500,2.2415
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,2,CPU pool=2,5,2056,2736000,2.7360
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,4,CPU pool=4,1,2056,1785900,1.7859
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,4,CPU pool=4,2,2056,2247600,2.2476
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,4,CPU pool=4,3,2056,2142100,2.1421
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,4,CPU pool=4,4,2056,2402300,2.4023
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,4,CPU pool=4,5,2056,2243100,2.2431
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,8,CPU pool=8,1,2056,2593100,2.5931
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,8,CPU pool=8,2,2056,2085500,2.0855
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,8,CPU pool=8,3,2056,2200400,2.2004
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,8,CPU pool=8,4,2056,2074000,2.0740
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,8,CPU pool=8,5,2056,4231100,4.2311
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,12,CPU pool=12,1,2056,3374300,3.3743
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,12,CPU pool=12,2,2056,3141200,3.1412
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,12,CPU pool=12,3,2056,3764100,3.7641
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,12,CPU pool=12,4,2056,3229800,3.2298
+ParallelCPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,12,CPU pool=12,5,2056,3693900,3.6939
+ParallelGPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,256,GPU Intel(R) UHD Graphics wg=256,1,2056,1387500,1.3875
+ParallelGPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,256,GPU Intel(R) UHD Graphics wg=256,2,2056,1379800,1.3798
+ParallelGPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,256,GPU Intel(R) UHD Graphics wg=256,3,2056,1721200,1.7212
+ParallelGPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,256,GPU Intel(R) UHD Graphics wg=256,4,2056,1884700,1.8847
+ParallelGPU,MobyDick-217452.txt (pequeno),Moby Dick,pequeno,the,199997,256,GPU Intel(R) UHD Graphics wg=256,5,2056,1420200,1.4202
+SerialCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU serial,1,6543,5576200,5.5762
+SerialCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU serial,2,6543,7269300,7.2693
+SerialCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU serial,3,6543,6058800,6.0588
+SerialCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU serial,4,6543,6711300,6.7113
+SerialCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU serial,5,6543,6367600,6.3676
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU pool=1,1,6543,7358600,7.3586
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU pool=1,2,6543,6278600,6.2786
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU pool=1,3,6543,7070700,7.0707
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU pool=1,4,6543,6548800,6.5488
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,1,CPU pool=1,5,6543,7584000,7.5840
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,2,CPU pool=2,1,6543,5340000,5.3400
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,2,CPU pool=2,2,6543,7465900,7.4659
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,2,CPU pool=2,3,6543,5378600,5.3786
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,2,CPU pool=2,4,6543,5689100,5.6891
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,2,CPU pool=2,5,6543,6522900,6.5229
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,4,CPU pool=4,1,6543,5638300,5.6383
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,4,CPU pool=4,2,6543,6456100,6.4561
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,4,CPU pool=4,3,6543,5582700,5.5827
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,4,CPU pool=4,4,6543,5819800,5.8198
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,4,CPU pool=4,5,6543,4892700,4.8927
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,8,CPU pool=8,1,6543,6063700,6.0637
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,8,CPU pool=8,2,6543,6352200,6.3522
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,8,CPU pool=8,3,6543,6098900,6.0989
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,8,CPU pool=8,4,6543,5454000,5.4540
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,8,CPU pool=8,5,6543,6734000,6.7340
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,12,CPU pool=12,1,6543,6621700,6.6217
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,12,CPU pool=12,2,6543,9347000,9.3470
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,12,CPU pool=12,3,6543,6112500,6.1125
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,12,CPU pool=12,4,6543,8034400,8.0344
+ParallelCPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,12,CPU pool=12,5,6543,6423600,6.4236
+ParallelGPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,256,GPU Intel(R) UHD Graphics wg=256,1,6543,4400400,4.4004
+ParallelGPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,256,GPU Intel(R) UHD Graphics wg=256,2,6543,3673000,3.6730
+ParallelGPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,256,GPU Intel(R) UHD Graphics wg=256,3,6543,4170800,4.1708
+ParallelGPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,256,GPU Intel(R) UHD Graphics wg=256,4,6543,4948200,4.9482
+ParallelGPU,MobyDick-217452.txt (medio),Moby Dick,medio,the,599992,256,GPU Intel(R) UHD Graphics wg=256,5,6543,4694800,4.6948
+SerialCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU serial,1,14727,18089400,18.0894
+SerialCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU serial,2,14727,16007200,16.0072
+SerialCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU serial,3,14727,13119900,13.1199
+SerialCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU serial,4,14727,15863400,15.8634
+SerialCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU serial,5,14727,13495100,13.4951
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU pool=1,1,14727,17038800,17.0388
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU pool=1,2,14727,16436200,16.4362
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU pool=1,3,14727,14504000,14.5040
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU pool=1,4,14727,14725200,14.7252
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,1,CPU pool=1,5,14727,14644000,14.6440
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,2,CPU pool=2,1,14727,10828800,10.8288
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,2,CPU pool=2,2,14727,11151200,11.1512
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,2,CPU pool=2,3,14727,11625000,11.6250
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,2,CPU pool=2,4,14727,12088200,12.0882
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,2,CPU pool=2,5,14727,12081800,12.0818
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,4,CPU pool=4,1,14727,10262700,10.2627
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,4,CPU pool=4,2,14727,9440300,9.4403
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,4,CPU pool=4,3,14727,11241100,11.2411
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,4,CPU pool=4,4,14727,11602200,11.6022
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,4,CPU pool=4,5,14727,9555600,9.5556
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,8,CPU pool=8,1,14727,11611900,11.6119
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,8,CPU pool=8,2,14727,9954400,9.9544
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,8,CPU pool=8,3,14727,9391100,9.3911
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,8,CPU pool=8,4,14727,10384800,10.3848
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,8,CPU pool=8,5,14727,8087100,8.0871
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,12,CPU pool=12,1,14727,14403000,14.4030
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,12,CPU pool=12,2,14727,14074600,14.0746
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,12,CPU pool=12,3,14727,13072100,13.0721
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,12,CPU pool=12,4,14727,10728800,10.7288
+ParallelCPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,12,CPU pool=12,5,14727,11616700,11.6167
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,64,GPU Intel(R) UHD Graphics wg=64,1,14727,7993400,7.9934
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,64,GPU Intel(R) UHD Graphics wg=64,2,14727,8302100,8.3021
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,64,GPU Intel(R) UHD Graphics wg=64,3,14727,8674000,8.6740
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,64,GPU Intel(R) UHD Graphics wg=64,4,14727,8019900,8.0199
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,64,GPU Intel(R) UHD Graphics wg=64,5,14727,7887800,7.8878
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,128,GPU Intel(R) UHD Graphics wg=128,1,14727,8619700,8.6197
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,128,GPU Intel(R) UHD Graphics wg=128,2,14727,10376700,10.3767
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,128,GPU Intel(R) UHD Graphics wg=128,3,14727,8025600,8.0256
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,128,GPU Intel(R) UHD Graphics wg=128,4,14727,9916400,9.9164
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,128,GPU Intel(R) UHD Graphics wg=128,5,14727,11237100,11.2371
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,256,GPU Intel(R) UHD Graphics wg=256,1,14727,11048700,11.0487
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,256,GPU Intel(R) UHD Graphics wg=256,2,14727,10884800,10.8848
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,256,GPU Intel(R) UHD Graphics wg=256,3,14727,10457700,10.4577
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,256,GPU Intel(R) UHD Graphics wg=256,4,14727,11037000,11.0370
+ParallelGPU,MobyDick-217452.txt (grande),Moby Dick,grande,the,1260539,256,GPU Intel(R) UHD Graphics wg=256,5,14727,7300900,7.3009

@@ -1,0 +1,10 @@
+data=2026-12-02T08:38:02.182429200
+java=25.0.4.1 Eclipse Adoptium
+jvm=OpenJDK 64-Bit Server VM
+os=Windows 11 amd64 10.0
+processadores_logicos=12
+pools=[1, 2, 4, 8, 12]
+repeticoes=5
+opencl=GPU: Intel(R) UHD Graphics (Intel(R) Corporation), unidades de computação=80, grupo máximo=512, grupo usado=256, memória local=65536 bytes, alocação máxima=1714814976 bytes
+gpu_real=true
+grupos_opencl=[64, 128, 256]

@@ -8,7 +8,7 @@
 
 Este trabalho compara a contagem de uma palavra em texto nos três modos pedidos: serial na CPU, paralelo na CPU com um pool de threads e paralelo na GPU com OpenCL. A implementação está em Java e usa a biblioteca JOCL 2.0.4.
 
-As entradas são os três livros fornecidos: *Don Quijote* (espanhol), *Dracula* e *Moby Dick* (inglês). Cada livro foi medido inteiro e também em dois prefixos, para separar o efeito do tamanho do efeito da obra. Cada configuração rodou cinco vezes. Os três métodos sempre devolveram a mesma contagem.
+As entradas são os três livros fornecidos: *Don Quixote* (espanhol), *Dracula* e *Moby Dick* (inglês). Cada livro foi medido inteiro e também em dois prefixos, para separar o efeito do tamanho do efeito da obra. Cada configuração rodou cinco vezes. Os três métodos sempre devolveram a mesma contagem.
 
 Nos livros inteiros, a CPU paralela ficou entre 1,5 e 1,8 vezes mais rápida que a serial, com o melhor resultado em 4 ou 8 threads. A GPU integrada ficou um pouco à frente da melhor CPU nesses três textos. Em trechos curtos, criar muitas threads frequentemente deixou a contagem mais lenta que o laço serial. Os tempos estão em `resultados/execucoes.csv` e `resultados/resumo.csv`, e os gráficos em `resultados/graficos/`.
 
@@ -32,7 +32,7 @@ ParallelCPU: 20769 ocorrências em 15 ms
 ParallelGPU: 20769 ocorrências em 15 ms
 ```
 
-Esse exemplo usa as médias do *Don Quijote* inteiro, com 8 threads na CPU e grupo de trabalho 256 na GPU.
+Esse exemplo usa as médias do *Don Quixote* inteiro, com 8 threads na CPU e grupo de trabalho 256 na GPU.
 
 ## Metodologia
 
@@ -44,11 +44,11 @@ Os textos são os arquivos do professor, na pasta `amostras`:
 
 | Arquivo | Obra | Idioma | Palavra | Tamanho completo |
 |---|---|---|---|---:|
-| `DonQuixote-388208.txt` | Don Quijote | espanhol | que | 2.168.073 caracteres |
+| `DonQuixote-388208.txt` | Don Quixote | espanhol | que | 2.168.073 caracteres |
 | `Dracula-165307.txt` | Dracula | inglês | the | 881.021 caracteres |
 | `MobyDick-217452.txt` | Moby Dick | inglês | the | 1.260.539 caracteres |
 
-*Don Quijote* está em espanhol, então a palavra contada é **que**. Nos dois livros em inglês a palavra é **the**. Essas palavras são frequentes na língua de cada obra, e a contagem percorre o arquivo inteiro, inclusive o cabeçalho do Project Gutenberg.
+*Don Quixote* está em espanhol, então a palavra contada é **que**. Nos dois livros em inglês a palavra é **the**. Essas palavras são frequentes na língua de cada obra, e a contagem percorre o arquivo inteiro, inclusive o cabeçalho do Project Gutenberg.
 
 Para variar o tamanho sem trocar o texto, cada livro também foi medido nos primeiros 200 mil caracteres e nos primeiros 600 mil, com o corte no fim de uma palavra. O tamanho grande é o arquivo completo. Pequeno e médio não são arquivos novos: são prefixos lidos em memória.
 
@@ -70,7 +70,7 @@ Nos três livros completos, serial, CPU paralela e GPU contaram o mesmo número 
 
 | Obra | Serial | Melhor CPU | Threads | Melhor GPU | Grupo |
 |---|---:|---:|---:|---:|---:|
-| Don Quijote | 26,99 ms | 15,17 ms | 8 | 14,90 ms | 256 |
+| Don Quixote | 26,99 ms | 15,17 ms | 8 | 14,90 ms | 256 |
 | Dracula | 10,37 ms | 6,93 ms | 4 | 5,10 ms | 64 |
 | Moby Dick | 15,32 ms | 9,89 ms | 8 | 8,18 ms | 64 |
 
@@ -80,31 +80,31 @@ O speedup da melhor CPU ficou em 1,78, 1,50 e 1,55. O da melhor GPU ficou em 1,8
 
 O tempo cresce com o tamanho do texto. No *Don Quijote*, o serial passou de 2,95 ms em 200 mil caracteres para 8,28 ms em 600 mil e 26,99 ms no livro inteiro. De 600 mil caracteres até o texto completo há cerca de 3,6 vezes mais caracteres e 3,3 vezes mais tempo, perto de uma reta. O trecho pequeno ainda carrega custo fixo, por isso a proporção entre o menor e o maior não é a mesma proporção de caracteres.
 
-![Tempo por tamanho em Don Quijote](resultados/graficos/tempo_por_tamanho_don_quijote.png)
+![Tempo por tamanho em Don Quixote](resultados/graficos/tempo_por_tamanho_don_quijote.png)
 
 ![Tempo por tamanho em Dracula](resultados/graficos/tempo_por_tamanho_dracula.png)
 
 ![Tempo por tamanho em Moby Dick](resultados/graficos/tempo_por_tamanho_moby_dick.png)
 
-A natureza do texto muda a contagem e, em menor grau, o tempo. *Dracula* é o menor livro e o mais rápido nos três métodos. *Don Quijote* é o maior e o mais lento. *Moby Dick* fica no meio. A palavra **que** é mais longa que **the**, e o espanhol tem mais acentos, mas a varredura lê todos os caracteres de qualquer forma. O tamanho do arquivo pesa mais do que a palavra escolhida.
+A natureza do texto muda a contagem e, em menor grau, o tempo. *Dracula* é o menor livro e o mais rápido nos três métodos. *Don Quixote* é o maior e o mais lento. *Moby Dick* fica no meio. A palavra **que** é mais longa que **the**, e o espanhol tem mais acentos, mas a varredura lê todos os caracteres de qualquer forma. O tamanho do arquivo pesa mais do que a palavra escolhida.
 
 ![Threads nos textos completos](resultados/graficos/nucleos_textos_grandes.png)
 
 ![Speedup nos textos completos](resultados/graficos/speedup_textos_grandes.png)
 
-Passar de 1 para 2 threads é o maior salto. De 2 para 8 o tempo ainda cai, e de 8 para 12 volta a subir nos três livros. O i5-1235U tem dois núcleos de desempenho com hyper-threading e oito núcleos de eficiência. Com 12 threads, parte do trabalho cai nos núcleos mais lentos e as threads disputam a mesma memória. A eficiência acompanha essa queda: no *Don Quijote* inteiro ela vai de 1,04 com 1 thread para 0,75 com 2, 0,43 com 4, 0,22 com 8 e 0,13 com 12. O speedup de 1,78 com 8 threads está longe dos 8 ideais. A lei de Amdahl aparece aqui: a montagem do pool e a leitura sequencial da memória não paralelizam.
+Passar de 1 para 2 threads é o maior salto. De 2 para 8 o tempo ainda cai, e de 8 para 12 volta a subir nos três livros. O i5-1235U tem dois núcleos de desempenho com hyper-threading e oito núcleos de eficiência. Com 12 threads, parte do trabalho cai nos núcleos mais lentos e as threads disputam a mesma memória. A eficiência acompanha essa queda: no *Don Quixote* inteiro ela vai de 1,04 com 1 thread para 0,75 com 2, 0,43 com 4, 0,22 com 8 e 0,13 com 12. O speedup de 1,78 com 8 threads está longe dos 8 ideais. A lei de Amdahl aparece aqui: a montagem do pool e a leitura sequencial da memória não paralelizam.
 
 ![Eficiência nos textos completos](resultados/graficos/eficiencia_textos_grandes.png)
 
-Nos prefixos de 200 mil caracteres, muitas threads atrapalham. No começo do *Don Quijote*, o serial levou 2,95 ms e o pool de 2 threads levou 9,31 ms, com desvio alto. O custo de criar o pool é da mesma ordem do que a contagem. *Moby Dick* pequeno repetiu o padrão: 12 threads (3,44 ms) ficaram mais lentas que o serial (2,21 ms).
+Nos prefixos de 200 mil caracteres, muitas threads atrapalham. No começo do *Don Quixote*, o serial levou 2,95 ms e o pool de 2 threads levou 9,31 ms, com desvio alto. O custo de criar o pool é da mesma ordem do que a contagem. *Moby Dick* pequeno repetiu o padrão: 12 threads (3,44 ms) ficaram mais lentas que o serial (2,21 ms).
 
 ![Threads nos textos pequenos](resultados/graficos/nucleos_textos_pequenos.png)
 
-O tamanho do grupo de trabalho da GPU, entre 64 e 256, mudou poucos milissegundos. Em *Dracula* e *Moby Dick* o grupo 64 foi o mais rápido. No *Don Quijote* os três grupos ficaram entre 14,90 ms e 15,97 ms, dentro da variação das repetições. Para esta busca, ajustar o grupo importa menos do que escolher entre serial, pool de CPU e GPU.
+O tamanho do grupo de trabalho da GPU, entre 64 e 256, mudou poucos milissegundos. Em *Dracula* e *Moby Dick* o grupo 64 foi o mais rápido. No *Don Quixote* os três grupos ficaram entre 14,90 ms e 15,97 ms, dentro da variação das repetições. Para esta busca, ajustar o grupo importa menos do que escolher entre serial, pool de CPU e GPU.
 
 ![Grupo de trabalho da GPU](resultados/graficos/gpu_workgroup.png)
 
-Cinco repetições deixam essa leitura mais firme. Nos livros completos, o coeficiente de variação do serial ficou entre 11% e 13%. Há exceções em trechos curtos: o pool de 2 threads no começo do *Don Quijote* teve coeficiente de 83%, e o serial do começo de *Dracula* teve 45%. Por isso a comparação principal usa os livros inteiros, em que a média se estabiliza.
+Cinco repetições deixam essa leitura mais firme. Nos livros completos, o coeficiente de variação do serial ficou entre 11% e 13%. Há exceções em trechos curtos: o pool de 2 threads no começo do *Don Quixote* teve coeficiente de 83%, e o serial do começo de *Dracula* teve 45%. Por isso a comparação principal usa os livros inteiros, em que a média se estabiliza.
 
 A tabela completa, com desvio, mínimo, máximo, speedup e eficiência, está em `resultados/tabela_resumo.md`. Cada repetição está em `resultados/execucoes.csv`. A janela Swing, com a tabela e os mesmos gráficos, abre com `executar.bat ui`.
 
@@ -147,7 +147,7 @@ executar.bat ui
 - Amdahl, Gene M. Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities. *AFIPS Conference Proceedings*, 1967.
 - Hutter, Marco. JOCL: Java bindings for OpenCL, versão 2.0.4. Disponível em: http://www.jocl.org/
 - Oracle. *java.util.concurrent*, documentação do `ExecutorService`. Java SE.
-- Project Gutenberg. *Don Quijote*, *Dracula* e *Moby Dick; Or, The Whale*. Textos usados como amostras.
+- Project Gutenberg. *Don Quixote*, *Dracula* e *Moby Dick; Or, The Whale*. Textos usados como amostras.
 
 ## Anexos
 

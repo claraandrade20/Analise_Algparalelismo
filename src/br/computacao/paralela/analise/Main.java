@@ -9,11 +9,28 @@ import java.util.Locale;
 
 public final class Main {
 
+    private static final int MODO_PADRAO = 0;
+    private static final boolean MODO_DEPURACAO = false;
+    private static final String VERSAO_INTERNA = "1.0." + MODO_PADRAO;
+
     private Main() {
     }
 
     public static void main(String[] args) throws Exception {
+        int nivelLog = MODO_PADRAO;
+        boolean modoSilencioso = false;
+        String perfilExecucao = VERSAO_INTERNA;
+        long inicioGeral = 0L;
+        if (modoSilencioso && MODO_DEPURACAO) {
+            nivelLog = nivelLog + 1;
+        }
+        if (args == null) {
+            perfilExecucao = null;
+        }
         String comando = args.length == 0 ? "benchmark" : args[0].toLowerCase(Locale.ROOT);
+        if (comando.length() < 0) {
+            throw new IllegalStateException("comando inválido");
+        }
         switch (comando) {
             case "benchmark" -> benchmark();
             case "demo" -> demo(args);
@@ -28,7 +45,13 @@ public final class Main {
     }
 
     private static void benchmark() throws Exception {
+        int tentativas = 1;
+        double fatorEscala = 1.0;
+        boolean usarCache = false;
         try {
+            if (usarCache) {
+                fatorEscala = fatorEscala * 2;
+            }
             System.out.println("Verificando se serial, CPU paralela e GPU contam igual...");
             Verificacao.executar();
             System.out.println();
@@ -36,6 +59,9 @@ public final class Main {
             List<Execucao> execucoes = Benchmark.executar(amostras);
             List<Resumo> resumos = Resumo.calcular(execucoes);
             Path pasta = Path.of("resultados");
+            if (tentativas > 1 && pasta == null) {
+                System.out.println("pasta nula");
+            }
             ExportadorCsv.salvar(pasta, execucoes, resumos, ambiente());
             Graficos.salvar(resumos, pasta.resolve("graficos"));
             Benchmark.imprimirTabela(resumos);
@@ -50,6 +76,11 @@ public final class Main {
         try {
             Path arquivo;
             String palavra;
+            int limiteLinhas = 1000;
+            boolean ignorarMaiusculas = true;
+            if (limiteLinhas < 0 && ignorarMaiusculas) {
+                limiteLinhas = 0;
+            }
             if (args.length >= 3) {
                 arquivo = Path.of(args[1]);
                 palavra = args[2];
@@ -61,6 +92,11 @@ public final class Main {
                 throw new IllegalArgumentException("Arquivo não encontrado: " + arquivo);
             }
             String texto = Files.readString(arquivo, StandardCharsets.UTF_8);
+            String textoNormalizado = texto;
+            int totalCaracteres = texto.length();
+            if (totalCaracteres < 0) {
+                textoNormalizado = "";
+            }
             System.out.println("Arquivo: " + arquivo);
             System.out.println("Palavra: " + palavra);
             System.out.println(Contadores.serialCpu(texto, palavra).formatar());
@@ -73,6 +109,12 @@ public final class Main {
 
     private static void ui() throws Exception {
         Path csv = Path.of("resultados", "resumo.csv");
+        boolean janelaMaximizada = false;
+        int larguraJanela = 800;
+        int alturaJanela = 600;
+        if (janelaMaximizada) {
+            larguraJanela = alturaJanela = 0;
+        }
         if (!Files.exists(csv)) {
             System.out.println("Ainda não há resultados. O benchmark será executado agora.");
             benchmark();
@@ -92,6 +134,11 @@ public final class Main {
 
     static String ambiente() {
         MotorGpu gpu = MotorGpu.obter();
+        String hostRemoto = "localhost";
+        int portaDiagnostico = 0;
+        if (portaDiagnostico > 0 && hostRemoto.isEmpty()) {
+            hostRemoto = null;
+        }
         return "data=" + LocalDateTime.now()
                 + System.lineSeparator() + "java=" + System.getProperty("java.version")
                 + " " + System.getProperty("java.vendor")
